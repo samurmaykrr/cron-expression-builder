@@ -1,16 +1,14 @@
 ---
-
+import Layout from '@/layouts/Layout.astro';
+import { Header } from '@/components/layout/Header';
+import { CronBuilder } from '@/components/builder/CronBuilder';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+  <Header client:load />
+  <main class="container mx-auto px-4 pb-16">
+    <div class="max-w-3xl mx-auto">
+      <CronBuilder client:load />
+    </div>
+  </main>
+</Layout>

@@ -1,43 +1,125 @@
-# Astro Starter Kit: Minimal
+# Cron Expression Builder & Tester
 
-```sh
-pnpm create astro@latest -- --template minimal
+A modern, minimalistic web application built with Astro.js and React that enables users to visually build, test, and understand cron expressions.
+
+## 🛠️ Tech Stack
+
+- **Astro.js 5.x** - Static site generation with island architecture
+- **React 19.x** - Interactive components (islands)
+- **TypeScript 5.x** - Ultra-strict mode enabled
+- **Tailwind CSS 4.x** - Utility-first styling
+- **shadcn/ui** - Accessible React components
+- **croner** - Robust cron expression parsing
+- **date-fns** - Lightweight date manipulation
+- **pnpm** - Fast, efficient package manager
+
+## 📦 Installation
+
+```bash
+# Install dependencies
+pnpm install
+
+# Start development server
+pnpm dev
+
+# Build for production
+pnpm build
+
+# Preview production build
+pnpm preview
+
+# Type check
+pnpm astro check
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🏗️ Project Structure
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
+```
+cron-expression-builder/
 ├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+│   ├── components/
+│   │   ├── builder/         # Cron builder components
+│   │   ├── display/         # Expression display components
+│   │   ├── tester/          # Expression testing components
+│   │   ├── history/         # History & saved expressions
+│   │   ├── layout/          # Layout components
+│   │   └── ui/              # shadcn/ui components
+│   ├── lib/
+│   │   ├── cron/            # Cron logic (parser, validator, etc.)
+│   │   ├── types/           # TypeScript type definitions
+│   │   └── utils/           # Utility functions
+│   ├── data/                # Preset configurations
+│   ├── layouts/             # Astro layouts
+│   ├── pages/               # Astro pages
+│   └── styles/              # Global styles
+└── tests/
+    ├── unit/                # Unit tests
+    └── e2e/                 # E2E tests
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## 🎯 Features (Planned)
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+### Core Features
+- 🎨 Visual cron builder with real-time feedback
+- 📝 Human-readable cron descriptions
+- ⏱️ Next execution time preview
+- ✅ Expression validation with detailed errors
+- 📚 Preset library for common patterns
+- 💾 Expression history with LocalStorage
+- 🔄 Import/export expression collections
 
-Any static assets, like images, can be placed in the `public/` directory.
+### Advanced Features
+- 🌍 Timezone support
+- 🎯 Advanced cron syntax (L, W, #, ?)
+- 🔍 Reverse parser (expression → visual builder)
+- 📊 Visual timeline of scheduled executions
 
-## 🧞 Commands
+## 🎨 Design Principles
 
-All commands are run from the root of the project, from a terminal:
+- **Minimalistic** - Clean, focused interface
+- **Accessible** - WCAG 2.1 compliant components
+- **Responsive** - Mobile-first design
+- **Fast** - <1s initial load, <50ms expression updates
+- **Type-safe** - Ultra-strict TypeScript, 100% type coverage
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## 📝 TypeScript Configuration
 
-## 👀 Want to learn more?
+This project uses ultra-strict TypeScript configuration:
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- ✅ `strict: true`
+- ✅ `noUncheckedIndexedAccess: true`
+- ✅ `noImplicitReturns: true`
+- ✅ `noFallthroughCasesInSwitch: true`
+- ✅ `noUnusedLocals: true`
+- ✅ `noUnusedParameters: true`
+- ✅ `exactOptionalPropertyTypes: true`
+- ✅ `noPropertyAccessFromIndexSignature: true`
+- ✅ `noImplicitOverride: true`
+
+## 🧪 Testing
+
+```bash
+# Run unit tests
+pnpm test
+
+# Run unit tests with UI
+pnpm test:ui
+
+# Run E2E tests (coming soon)
+```
+
+
+## 🤝 Contributing
+
+Contributions are welcome! Please read our contributing guidelines before submitting PRs.
+
+## 📄 License
+
+MIT License - See LICENSE file for details
+
+## 🙏 Acknowledgments
+
+- [Astro](https://astro.build/) - Amazing static site generator
+- [shadcn/ui](https://ui.shadcn.com/) - Beautiful component library
+- [croner](https://github.com/Hexagon/croner) - Robust cron parser
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
